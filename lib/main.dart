@@ -1,4 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:untitled/home/home.dart';
+import 'package:untitled/post_details_screen/post_details_screen.dart';
+import 'package:untitled/profile_details_screen/profile_details_screen.dart';
+import 'package:untitled/search_screen/blood_search_screen.dart';
+import 'package:untitled/search_screen/search_home_screen.dart';
+import 'package:untitled/search_widget/blood_search_result_screen.dart';
+import 'package:untitled/signup_screen/signup_screen.dart';
+import 'package:untitled/splash/splash_screen.dart';
+import 'blood_donar/bloodDonarScreen.dart';
+import 'blood_request_screen/blood_request_secreen.dart';
+import 'create_donate_screen/create_donate_screen.dart';
+import 'login_screen/login_screen.dart';
+import 'nav.dart';
 
 void main() {
   runApp(const MyApp());
@@ -30,7 +43,9 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: SplashScreen(),
+
+
     );
   }
 }
